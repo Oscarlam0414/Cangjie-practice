@@ -1338,7 +1338,7 @@
         renderComposition();
       } else if (e.key === " " || e.key === "Enter") {
         e.preventDefault();
-        if (state.buffer.length === 0 && e.key === " ") {
+        if (state.buffer.length === 0 && e.key === "Tab") {
           toggleHints();
         } else {
           submitBuffer();
