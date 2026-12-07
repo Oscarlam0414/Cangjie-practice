@@ -1336,13 +1336,12 @@
         e.preventDefault();
         state.buffer = "";
         renderComposition();
-      } else if (e.key === "Tab" || e.key === "Enter") {
+      } else if (e.key === "Tab") {
         e.preventDefault();
-        if (state.buffer.length === 0 && e.key === "Tab") {
-          toggleHints();
-        } else {
-          submitBuffer();
-        }
+        toggleHints();
+      } else if (e.key === " " || e.key === "Enter") {
+        e.preventDefault();
+        submitBuffer();
       }
     });
   }
